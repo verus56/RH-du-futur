@@ -1,0 +1,40 @@
+{
+  "evaluations": [
+    {
+      "code": "wms",
+      "statut": "rempli",
+      "citation": "SAP EWM et Reflex (côté fonctionnel)",
+      "explication": "SAP EWM et Reflex maîtrisés côté fonctionnel, projets WMS cadrés."
+    },
+    {
+      "code": "francais",
+      "statut": "rempli",
+      "citation": "Diplôme d'ingénieur, École Centrale de Nantes, option génie industriel",
+      "explication": "Exigence 4.10 : CV rédigé en français, parcours en France, aucun niveau déclaré ; diplôme français et CV rédigé en français."
+    },
+    {
+      "code": "anglais",
+      "statut": "rempli",
+      "citation": "anglais bilingue",
+      "explication": "Anglais bilingue."
+    },
+    {
+      "code": "formation",
+      "statut": "rempli",
+      "citation": "Diplôme d'ingénieur, École Centrale de Nantes, option génie industriel",
+      "explication": "Diplôme d'ingénieur (Bac+5), option génie industriel."
+    },
+    {
+      "code": "disponibilite",
+      "statut": "inconnu",
+      "citation": null,
+      "explication": "Aucune information sur la disponibilité dans le CV."
+    },
+    {
+      "code": "securite",
+      "statut": "inconnu",
+      "citation": null,
+      "explication": "Aucune information sur la sécurité ou le CACES dans le CV."
+    }
+  ]
+}

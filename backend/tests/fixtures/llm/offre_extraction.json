@@ -1,0 +1,46 @@
+{
+  "criteres": [
+    {
+      "libelle": "Management d'équipes logistiques",
+      "niveau": "eliminatoire",
+      "description": "5 ans minimum en management d'équipes logistiques de plus de 30 personnes.",
+      "code": "management"
+    },
+    {
+      "libelle": "Maîtrise opérationnelle d'un WMS",
+      "niveau": "eliminatoire",
+      "description": "Maîtrise opérationnelle d'un WMS (SAP EWM, Manhattan ou équivalent).",
+      "code": "wms"
+    },
+    {
+      "libelle": "Français courant",
+      "niveau": "eliminatoire",
+      "description": "Français courant indispensable.",
+      "code": "francais"
+    },
+    {
+      "libelle": "Anglais professionnel",
+      "niveau": "important",
+      "description": "Anglais professionnel (échanges avec des prestataires européens).",
+      "code": "anglais"
+    },
+    {
+      "libelle": "Formation Bac+3 en logistique",
+      "niveau": "important",
+      "description": "Bac+3 minimum en logistique, ou expérience équivalente.",
+      "code": "formation"
+    },
+    {
+      "libelle": "Disponibilité horaires décalés",
+      "niveau": "important",
+      "description": "Horaires décalés ponctuels lors des pics d'activité ; prise de poste dès que possible.",
+      "code": "disponibilite"
+    },
+    {
+      "libelle": "Culture sécurité (CACES apprécié)",
+      "niveau": "apprecie",
+      "description": "Culture sécurité démontrée ; CACES apprécié.",
+      "code": "securite"
+    }
+  ]
+}

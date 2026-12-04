@@ -1,0 +1,120 @@
+{
+  "score_global": 18,
+  "niveau_confiance": "moyen",
+  "points_forts": [
+    {
+      "texte": "Encadre une équipe en grande surface.",
+      "source": "cv",
+      "citation": "Management d'une équipe de 8 employés"
+    },
+    {
+      "texte": "Montre un goût pour l'organisation des flux.",
+      "source": "entretien",
+      "citation": "J'aime l'organisation des flux et la gestion des stocks"
+    }
+  ],
+  "competences_manquantes": [
+    {
+      "critere_id": "b2a6da2d-e42d-5d1e-a533-8b0b0aeeb73f",
+      "critere_libelle": "Maîtrise opérationnelle d'un WMS",
+      "explication": "Aucune expérience d'un WMS, confirmée en entretien."
+    },
+    {
+      "critere_id": "eb3fc7ed-79ed-5f19-8bde-4bdc7d9209ff",
+      "critere_libelle": "Management d'équipes logistiques",
+      "explication": "Équipe de 8 personnes, loin du seuil de 30 personnes en logistique."
+    },
+    {
+      "critere_id": "1c571c51-064f-5e03-8878-64d26337e48c",
+      "critere_libelle": "Anglais professionnel",
+      "explication": "Anglais scolaire (A2) : en deçà de l'anglais professionnel demandé."
+    }
+  ],
+  "analyse_reponses": [
+    {
+      "question_id": "disponibilite",
+      "question": "Quand seriez-vous disponible pour prendre ce poste ?",
+      "resume": "Disponible dans un mois.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "dans un mois"
+    },
+    {
+      "question_id": "mobilite",
+      "question": "Êtes-vous mobile géographiquement ?",
+      "resume": "Préfère rester autour de Grenoble.",
+      "adequation": "insuffisante",
+      "vigilance": null,
+      "citation": "je préfère rester autour de Grenoble"
+    },
+    {
+      "question_id": "pretentions_salariales",
+      "question": "Quelles sont vos prétentions salariales ?",
+      "resume": "Environ 32 k€ bruts annuels.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "Autour de 32 000 euros bruts annuels"
+    },
+    {
+      "question_id": "permis_conduire",
+      "question": "Avez-vous le permis de conduire ?",
+      "resume": "Titulaire du permis.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "Oui, j'ai le permis de conduire"
+    },
+    {
+      "question_id": "horaires_decales",
+      "question": "Êtes-vous disponible pour travailler en horaires décalés ?",
+      "resume": "Habituée aux horaires variables.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "j'ai l'habitude des horaires variables"
+    },
+    {
+      "question_id": "niveau_anglais",
+      "question": "Quel est votre niveau d'anglais ?",
+      "resume": "Anglais scolaire.",
+      "adequation": "insuffisante",
+      "vigilance": null,
+      "citation": "Scolaire, je dirais A2"
+    },
+    {
+      "question_id": "perso_1",
+      "question": "Avez-vous déjà utilisé un système de gestion d'entrepôt (WMS) ?",
+      "resume": "N'a jamais utilisé de WMS.",
+      "adequation": "insuffisante",
+      "vigilance": null,
+      "citation": "jamais un WMS"
+    },
+    {
+      "question_id": "perso_2",
+      "question": "Qu'est-ce qui vous motive dans cette reconversion vers la logistique ?",
+      "resume": "Reconversion motivée par l'organisation des flux.",
+      "adequation": "partielle",
+      "vigilance": null,
+      "citation": "je veux évoluer vers un poste de responsable"
+    }
+  ],
+  "recommandation": {
+    "valeur": "refuser",
+    "argumentaire": "Aucune expérience de WMS ni de logistique, équipe de 8 personnes et anglais scolaire : le profil est trop éloigné des exigences de l'offre.",
+    "references": [
+      {
+        "type": "analyse_reponse",
+        "index": 6
+      },
+      {
+        "type": "competence_manquante",
+        "index": 0
+      },
+      {
+        "type": "competence_manquante",
+        "index": 1
+      }
+    ]
+  },
+  "limites": [
+    "Reconversion récente : le potentiel d'évolution n'est pas évalué ici."
+  ]
+}

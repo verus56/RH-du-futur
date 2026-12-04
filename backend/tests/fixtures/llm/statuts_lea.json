@@ -1,0 +1,40 @@
+{
+  "evaluations": [
+    {
+      "code": "wms",
+      "statut": "rempli",
+      "citation": "Utilisation quotidienne de Manhattan WMS, paramétrage des règles de réapprovisionnement",
+      "explication": "Utilisation quotidienne et paramétrage de Manhattan WMS."
+    },
+    {
+      "code": "francais",
+      "statut": "rempli",
+      "citation": "Licence Économie-Gestion, Université de Lille",
+      "explication": "Exigence 4.10 : CV rédigé en français, parcours en France, aucun niveau déclaré ; études en France (Université de Lille) et CV rédigé en français."
+    },
+    {
+      "code": "anglais",
+      "statut": "rempli",
+      "citation": "anglais courant (C1)",
+      "explication": "Anglais courant, niveau C1."
+    },
+    {
+      "code": "formation",
+      "statut": "rempli",
+      "citation": "Master Supply Chain Management, KEDGE Business School",
+      "explication": "Master (Bac+5) en supply chain."
+    },
+    {
+      "code": "disponibilite",
+      "statut": "inconnu",
+      "citation": null,
+      "explication": "Seule une mobilité nationale est mentionnée ; rien sur les horaires décalés."
+    },
+    {
+      "code": "securite",
+      "statut": "inconnu",
+      "citation": null,
+      "explication": "Aucune information sur la sécurité ou le CACES dans le CV."
+    }
+  ]
+}

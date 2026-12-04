@@ -1,0 +1,89 @@
+{
+  "langue": "fr",
+  "questions_perso": [
+    "Pouvez-vous décrire un déploiement WMS que vous avez piloté et ses résultats ?",
+    "Comment gérez-vous un pic d'activité avec une équipe réduite ?"
+  ],
+  "echanges": [
+    {
+      "question_id": "disponibilite",
+      "question": "Quand seriez-vous disponible pour prendre ce poste ?",
+      "reponse": "Je peux commencer dans deux mois, après mon préavis de huit semaines chez BRICOVAL.",
+      "analyse": {
+        "valeur_texte": "deux mois",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "mobilite",
+      "question": "Êtes-vous mobile géographiquement ?",
+      "reponse": "Oui, je suis mobile sur la région Auvergne-Rhône-Alpes et ouvert à un changement de ville pour le bon poste.",
+      "analyse": {
+        "valeur_texte": "mobile en région",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "pretentions_salariales",
+      "question": "Quelles sont vos prétentions salariales ?",
+      "reponse": "Je vise entre 55 000 et 60 000 euros bruts par an.",
+      "analyse": {
+        "valeur_texte": "55 000 - 60 000 EUR brut annuel",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "permis_conduire",
+      "question": "Avez-vous le permis de conduire ?",
+      "reponse": "Oui, j'ai le permis B.",
+      "analyse": {
+        "valeur_texte": null,
+        "valeur_booleen": true,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "horaires_decales",
+      "question": "Êtes-vous disponible pour travailler en horaires décalés ?",
+      "reponse": "Oui, les horaires décalés ne posent aucun problème, je les pratique déjà lors des pics.",
+      "analyse": {
+        "valeur_texte": null,
+        "valeur_booleen": true,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "niveau_anglais",
+      "question": "Quel est votre niveau d'anglais ?",
+      "reponse": "Courant, C1, je travaille régulièrement en anglais avec nos prestataires.",
+      "analyse": {
+        "valeur_texte": "C1",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "perso_1",
+      "question": "Pouvez-vous décrire un déploiement WMS que vous avez piloté et ses résultats ?",
+      "reponse": "Le déploiement de SAP EWM en 2021 : j'ai coordonné les tests, la formation de 45 personnes et le basculement de nuit, sans rupture de service.",
+      "analyse": {
+        "valeur_texte": "déploiement SAP EWM 2021",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "perso_2",
+      "question": "Comment gérez-vous un pic d'activité avec une équipe réduite ?",
+      "reponse": "Je planifie les renforts intérimaires trois semaines avant, j'organise des briefings quotidiens et je suis le taux de service heure par heure.",
+      "analyse": {
+        "valeur_texte": "renforts et briefings",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    }
+  ]
+}

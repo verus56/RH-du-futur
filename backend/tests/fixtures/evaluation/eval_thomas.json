@@ -1,0 +1,115 @@
+{
+  "score_global": 35,
+  "niveau_confiance": "moyen",
+  "points_forts": [
+    {
+      "texte": "A cadré des projets WMS, dont SAP EWM, côté fonctionnel.",
+      "source": "cv",
+      "citation": "Cadrage et assistance à maîtrise d'ouvrage de deux projets WMS (SAP EWM, Reflex)"
+    },
+    {
+      "texte": "Mène des diagnostics de productivité d'entrepôts avec gains chiffrés.",
+      "source": "cv",
+      "citation": "Diagnostics de productivité d'entrepôts : plans d'action à 8-15 % de gains"
+    }
+  ],
+  "competences_manquantes": [
+    {
+      "critere_id": "eb3fc7ed-79ed-5f19-8bde-4bdc7d9209ff",
+      "critere_libelle": "Management d'équipes logistiques",
+      "explication": "Aucun management hiérarchique d'équipe logistique, confirmé en entretien."
+    },
+    {
+      "critere_id": "5c0d3ce1-dd30-5d1f-8ceb-5b336121ab60",
+      "critere_libelle": "Disponibilité horaires décalés",
+      "explication": "Réticence déclarée envers les horaires décalés."
+    }
+  ],
+  "analyse_reponses": [
+    {
+      "question_id": "disponibilite",
+      "question": "Quand seriez-vous disponible pour prendre ce poste ?",
+      "resume": "Disponible sous deux mois.",
+      "adequation": "partielle",
+      "vigilance": null,
+      "citation": "après un préavis de huit semaines"
+    },
+    {
+      "question_id": "mobilite",
+      "question": "Êtes-vous mobile géographiquement ?",
+      "resume": "Préfère rester en Île-de-France.",
+      "adequation": "partielle",
+      "vigilance": "Mobilité géographique limitée.",
+      "citation": "je préfère rester en Île-de-France"
+    },
+    {
+      "question_id": "pretentions_salariales",
+      "question": "Quelles sont vos prétentions salariales ?",
+      "resume": "Environ 70 k€ bruts annuels.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "Environ 70 000 euros bruts par an"
+    },
+    {
+      "question_id": "permis_conduire",
+      "question": "Avez-vous le permis de conduire ?",
+      "resume": "Titulaire du permis.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "Oui, j'ai le permis"
+    },
+    {
+      "question_id": "horaires_decales",
+      "question": "Êtes-vous disponible pour travailler en horaires décalés ?",
+      "resume": "Préfère des horaires de bureau.",
+      "adequation": "insuffisante",
+      "vigilance": "Incompatible avec les horaires décalés de l'offre.",
+      "citation": "je préférerais des horaires de bureau"
+    },
+    {
+      "question_id": "niveau_anglais",
+      "question": "Quel est votre niveau d'anglais ?",
+      "resume": "Anglais bilingue.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "Bilingue, C2"
+    },
+    {
+      "question_id": "perso_1",
+      "question": "Avez-vous déjà dirigé hiérarchiquement une équipe d'exploitation en entrepôt ?",
+      "resume": "Confirme n'avoir jamais dirigé d'équipe d'entrepôt.",
+      "adequation": "insuffisante",
+      "vigilance": null,
+      "citation": "je n'ai jamais eu de responsabilité hiérarchique sur une équipe d'entrepôt"
+    },
+    {
+      "question_id": "perso_2",
+      "question": "Quelle est votre expérience de terrain en exploitation logistique ?",
+      "resume": "Expérience issue du conseil, pas de l'exploitation.",
+      "adequation": "insuffisante",
+      "vigilance": null,
+      "citation": "pas d'exploitation quotidienne"
+    }
+  ],
+  "recommandation": {
+    "valeur": "refuser",
+    "argumentaire": "Profil de conseil sans management hiérarchique ni exploitation quotidienne, confirmé en entretien, et réticence aux horaires décalés : l'écart avec l'offre est net.",
+    "references": [
+      {
+        "type": "analyse_reponse",
+        "index": 6
+      },
+      {
+        "type": "competence_manquante",
+        "index": 0
+      },
+      {
+        "type": "competence_manquante",
+        "index": 1
+      }
+    ]
+  },
+  "limites": [
+    "Compétences WMS réelles côté fonctionnel uniquement."
+  ]
+}

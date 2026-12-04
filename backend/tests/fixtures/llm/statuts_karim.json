@@ -1,0 +1,40 @@
+{
+  "evaluations": [
+    {
+      "code": "wms",
+      "statut": "rempli",
+      "citation": "Pilotage du déploiement de SAP EWM en 2021",
+      "explication": "Pilotage du déploiement de SAP EWM et rôle de key user puis référent site."
+    },
+    {
+      "code": "francais",
+      "statut": "rempli",
+      "citation": "Licence professionnelle Logistique et pilotage des flux, IUT Lyon 1",
+      "explication": "Exigence 4.10 : CV rédigé en français, parcours en France, aucun niveau déclaré ; cursus complet en français (IUT Lyon 1) et CV rédigé en français."
+    },
+    {
+      "code": "anglais",
+      "statut": "rempli",
+      "citation": "anglais courant (TOEIC 905)",
+      "explication": "Anglais courant, TOEIC 905, échanges réguliers avec des prestataires étrangers."
+    },
+    {
+      "code": "formation",
+      "statut": "rempli",
+      "citation": "Licence professionnelle Logistique et pilotage des flux, IUT Lyon 1",
+      "explication": "Licence professionnelle (Bac+3) en logistique."
+    },
+    {
+      "code": "disponibilite",
+      "statut": "inconnu",
+      "citation": null,
+      "explication": "Aucune information sur la disponibilité ou les horaires dans le CV."
+    },
+    {
+      "code": "securite",
+      "statut": "rempli",
+      "citation": "CACES R489 catégories 1, 3 et 5, SST",
+      "explication": "CACES R489 et SST ; plan sécurité avec taux de fréquence divisé par deux."
+    }
+  ]
+}

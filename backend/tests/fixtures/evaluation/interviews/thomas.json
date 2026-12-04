@@ -1,0 +1,89 @@
+{
+  "langue": "fr",
+  "questions_perso": [
+    "Avez-vous déjà dirigé hiérarchiquement une équipe d'exploitation en entrepôt ?",
+    "Quelle est votre expérience de terrain en exploitation logistique ?"
+  ],
+  "echanges": [
+    {
+      "question_id": "disponibilite",
+      "question": "Quand seriez-vous disponible pour prendre ce poste ?",
+      "reponse": "Disponible sous deux mois, après un préavis de huit semaines.",
+      "analyse": {
+        "valeur_texte": "deux mois",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "mobilite",
+      "question": "Êtes-vous mobile géographiquement ?",
+      "reponse": "Je suis basé à Paris, je peux être mobile en France mais je préfère rester en Île-de-France.",
+      "analyse": {
+        "valeur_texte": "Île-de-France",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "pretentions_salariales",
+      "question": "Quelles sont vos prétentions salariales ?",
+      "reponse": "Environ 70 000 euros bruts par an.",
+      "analyse": {
+        "valeur_texte": "70 000 EUR brut annuel",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "permis_conduire",
+      "question": "Avez-vous le permis de conduire ?",
+      "reponse": "Oui, j'ai le permis.",
+      "analyse": {
+        "valeur_texte": null,
+        "valeur_booleen": true,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "horaires_decales",
+      "question": "Êtes-vous disponible pour travailler en horaires décalés ?",
+      "reponse": "Les horaires décalés sont compliqués pour moi, je préférerais des horaires de bureau.",
+      "analyse": {
+        "valeur_texte": null,
+        "valeur_booleen": false,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "niveau_anglais",
+      "question": "Quel est votre niveau d'anglais ?",
+      "reponse": "Bilingue, C2.",
+      "analyse": {
+        "valeur_texte": "C2",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "perso_1",
+      "question": "Avez-vous déjà dirigé hiérarchiquement une équipe d'exploitation en entrepôt ?",
+      "reponse": "Non, j'ai coordonné des équipes projet de consultants, mais je n'ai jamais eu de responsabilité hiérarchique sur une équipe d'entrepôt.",
+      "analyse": {
+        "valeur_texte": "pas de management hiérarchique",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "perso_2",
+      "question": "Quelle est votre expérience de terrain en exploitation logistique ?",
+      "reponse": "Mon expérience vient de missions de conseil et de diagnostics d'entrepôts, pas d'exploitation quotidienne.",
+      "analyse": {
+        "valeur_texte": "conseil, pas d'exploitation",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    }
+  ]
+}

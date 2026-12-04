@@ -1,0 +1,40 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.hypothesis/
+.mypy_cache/
+.ruff_cache/
+.kiro
+.test/fixtures
+.docs
+docs/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+backend/scripts/
+backend/seed_data/
+# Données locales
+*.db
+*.sqlite
+*.sqlite3
+
+# Divers
+.vercel/
+.DS_Store
+Thumbs.db
+*.log
+
+# Base SQLite locale par défaut (backend/data/rh_du_futur.sqlite)
+backend/data/

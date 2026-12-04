@@ -1,0 +1,40 @@
+{
+  "evaluations": [
+    {
+      "code": "wms",
+      "statut": "rempli",
+      "citation": "SAP EWM key user, led the migration from SAP WM in 2019",
+      "explication": "SAP EWM key user et pilote de la migration depuis SAP WM."
+    },
+    {
+      "code": "francais",
+      "statut": "partiel",
+      "citation": "French (intermediate, B1)",
+      "explication": "Exigence 4.10 : CV non rédigé en français, statut selon le niveau déclaré ; français intermédiaire (B1) : niveau inférieur à « courant »."
+    },
+    {
+      "code": "anglais",
+      "statut": "rempli",
+      "citation": "English (fluent)",
+      "explication": "Anglais courant déclaré."
+    },
+    {
+      "code": "formation",
+      "statut": "rempli",
+      "citation": "MSc Industrial Engineering and Management, University of Porto",
+      "explication": "MSc (Bac+5) en ingénierie et management industriels."
+    },
+    {
+      "code": "disponibilite",
+      "statut": "inconnu",
+      "citation": null,
+      "explication": "Aucune information sur la disponibilité dans le CV."
+    },
+    {
+      "code": "securite",
+      "statut": "rempli",
+      "citation": "zero lost-time accidents in 2021",
+      "explication": "Zéro accident avec arrêt en 2021 ; culture sécurité démontrée."
+    }
+  ]
+}

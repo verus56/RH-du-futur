@@ -1,0 +1,74 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      # La clé est lue depuis .env ou l'environnement ; absente => mode dégradé.
+      MISTRAL_API_KEY: ${MISTRAL_API_KEY:-}
+      MISTRAL_LLM_MODEL: ${MISTRAL_LLM_MODEL:-mistral-small-latest}
+      MISTRAL_EVAL_MODEL: ${MISTRAL_EVAL_MODEL:-mistral-large-latest}
+      MISTRAL_STT_MODEL: ${MISTRAL_STT_MODEL:-voxtral-mini-transcribe-3-0}
+      MISTRAL_TTS_MODEL: ${MISTRAL_TTS_MODEL:-voxtral-mini-tts-3-0}
+      DATABASE_URL: ${DATABASE_URL:-sqlite:////data/app.db}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:3000}
+    ports:
+      - "8000:8000"
+    volumes:
+      - sqlite_data:/data
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8000}
+    environment:
+      NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8000}
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+  # Chargement des 6 CV d'exemple : docker compose --profile tools run --rm seed
+  seed:
+    profiles: ["tools"]
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      MISTRAL_API_KEY: ${MISTRAL_API_KEY:-}
+      MISTRAL_LLM_MODEL: ${MISTRAL_LLM_MODEL:-mistral-small-latest}
+      MISTRAL_EVAL_MODEL: ${MISTRAL_EVAL_MODEL:-mistral-large-latest}
+      MISTRAL_STT_MODEL: ${MISTRAL_STT_MODEL:-voxtral-mini-transcribe-3-0}
+      MISTRAL_TTS_MODEL: ${MISTRAL_TTS_MODEL:-voxtral-mini-tts-3-0}
+      DATABASE_URL: ${DATABASE_URL:-sqlite:////data/app.db}
+    command: ["python", "-m", "app.seed"]
+    volumes:
+      - sqlite_data:/data
+
+  # Tests : docker compose --profile tools run --rm tests
+  # Aucun appel réel à Mistral : la clé est volontairement vide et la base est en mémoire.
+  tests:
+    profiles: ["tools"]
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    environment:
+      MISTRAL_API_KEY: ""
+      DATABASE_URL: "sqlite://"
+    command: ["sh", "-c", "pip install --no-cache-dir -r requirements-dev.txt && pytest -q"]
+
+# PERSISTANCE : la base vit dans le volume nommé sqlite_data (/data/app.db). 
+# ATTENTION : `docker compose down -v` (ou `docker volume rm`) SUPPRIME ce volume et toutes les données.
+# Utiliser `docker compose down` (sans -v) pour arrêter. Sauvegarde : voir README, section Persistance.
+volumes:
+  sqlite_data:

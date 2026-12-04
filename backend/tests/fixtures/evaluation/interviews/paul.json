@@ -1,0 +1,89 @@
+{
+  "langue": "fr",
+  "questions_perso": [
+    "Pouvez-vous décrire votre utilisation du WMS de votre entreprise ?",
+    "Comment organisez-vous les départs de camions la nuit ?"
+  ],
+  "echanges": [
+    {
+      "question_id": "disponibilite",
+      "question": "Quand seriez-vous disponible pour prendre ce poste ?",
+      "reponse": "Je peux commencer dans six semaines.",
+      "analyse": {
+        "valeur_texte": "six semaines",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "mobilite",
+      "question": "Êtes-vous mobile géographiquement ?",
+      "reponse": "Oui, je suis mobile sur la région lyonnaise.",
+      "analyse": {
+        "valeur_texte": "région lyonnaise",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "pretentions_salariales",
+      "question": "Quelles sont vos prétentions salariales ?",
+      "reponse": "Environ 38 000 euros bruts par an.",
+      "analyse": {
+        "valeur_texte": "38 000 EUR brut annuel",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "permis_conduire",
+      "question": "Avez-vous le permis de conduire ?",
+      "reponse": "Oui, j'ai le permis.",
+      "analyse": {
+        "valeur_texte": null,
+        "valeur_booleen": true,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "horaires_decales",
+      "question": "Êtes-vous disponible pour travailler en horaires décalés ?",
+      "reponse": "Oui, je travaille déjà de nuit en équipes décalées.",
+      "analyse": {
+        "valeur_texte": null,
+        "valeur_booleen": true,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "niveau_anglais",
+      "question": "Quel est votre niveau d'anglais ?",
+      "reponse": "Scolaire, niveau A2.",
+      "analyse": {
+        "valeur_texte": "A2",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "perso_1",
+      "question": "Pouvez-vous décrire votre utilisation du WMS de votre entreprise ?",
+      "reponse": "J'utilise le WMS interne pour les étiquettes et les scans de départ, mais je ne le paramètre pas, c'est le service informatique qui le fait.",
+      "analyse": {
+        "valeur_texte": "usage de base du WMS",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "perso_2",
+      "question": "Comment organisez-vous les départs de camions la nuit ?",
+      "reponse": "Je répartis les quais selon les tournées, je contrôle les chargements et je m'assure que les 80 tournées partent à l'heure.",
+      "analyse": {
+        "valeur_texte": "répartition des quais",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    }
+  ]
+}

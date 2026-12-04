@@ -1,0 +1,40 @@
+{
+  "experiences": [
+    {
+      "poste": "Cheffe de rayon textile",
+      "duree_mois": 120,
+      "taille_equipe": 8,
+      "est_encadrement_hierarchique": true,
+      "citation": "Management d'une équipe de 8 employés"
+    },
+    {
+      "poste": "Employée commerciale",
+      "duree_mois": 36,
+      "taille_equipe": null,
+      "est_encadrement_hierarchique": false,
+      "citation": "Mise en rayon, réception des livraisons magasin"
+    }
+  ],
+  "outils": [
+    {
+      "valeur": "Excel",
+      "citation": "Excel"
+    },
+    {
+      "valeur": "Logiciel de caisse et de commande",
+      "citation": "logiciel de caisse et de commande de l'enseigne"
+    }
+  ],
+  "langues": [
+    {
+      "valeur": "Anglais scolaire",
+      "citation": "anglais scolaire"
+    }
+  ],
+  "certifications": [],
+  "formation": {
+    "valeur": "BTS Management des unités commerciales",
+    "citation": "BTS Management des unités commerciales"
+  },
+  "interruption_carriere": null
+}

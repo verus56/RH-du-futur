@@ -1,0 +1,120 @@
+{
+  "score_global": 62,
+  "niveau_confiance": "moyen",
+  "points_forts": [
+    {
+      "texte": "Utilise quotidiennement un WMS et paramètre le réapprovisionnement.",
+      "source": "cv",
+      "citation": "Utilisation quotidienne de Manhattan WMS, paramétrage des règles de réapprovisionnement"
+    },
+    {
+      "texte": "A géré un pic d'activité à fort volume.",
+      "source": "cv",
+      "citation": "Gestion des pics d'activité (Black Friday : x4 volumes)"
+    },
+    {
+      "texte": "Encadre une équipe de préparateurs et de caristes au quotidien.",
+      "source": "entretien",
+      "citation": "J'encadre douze préparateurs et deux caristes"
+    }
+  ],
+  "competences_manquantes": [
+    {
+      "critere_id": "eb3fc7ed-79ed-5f19-8bde-4bdc7d9209ff",
+      "critere_libelle": "Management d'équipes logistiques",
+      "explication": "Équipe de 14 personnes sans responsables d'équipe : en deçà du seuil de 30 personnes de l'offre."
+    },
+    {
+      "critere_id": "4db17a75-ecfd-5520-91ad-10733d0ca53c",
+      "critere_libelle": "Culture sécurité (CACES apprécié)",
+      "explication": "Quarts d'heure sécurité hebdomadaires mais pas de CACES."
+    }
+  ],
+  "analyse_reponses": [
+    {
+      "question_id": "disponibilite",
+      "question": "Quand seriez-vous disponible pour prendre ce poste ?",
+      "resume": "Préavis de trois mois.",
+      "adequation": "partielle",
+      "vigilance": "Délai supérieur au besoin de prise de poste rapide.",
+      "citation": "mon préavis est de trois mois"
+    },
+    {
+      "question_id": "mobilite",
+      "question": "Êtes-vous mobile géographiquement ?",
+      "resume": "Mobilité nationale.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "j'ai une mobilité nationale"
+    },
+    {
+      "question_id": "pretentions_salariales",
+      "question": "Quelles sont vos prétentions salariales ?",
+      "resume": "Environ 45 k€ bruts annuels.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "Autour de 45 000 euros bruts annuels"
+    },
+    {
+      "question_id": "permis_conduire",
+      "question": "Avez-vous le permis de conduire ?",
+      "resume": "Titulaire du permis de conduire.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "Oui, j'ai le permis de conduire"
+    },
+    {
+      "question_id": "horaires_decales",
+      "question": "Êtes-vous disponible pour travailler en horaires décalés ?",
+      "resume": "Habituée aux horaires décalés en période de pic.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "habituée aux horaires décalés pendant le Black Friday"
+    },
+    {
+      "question_id": "niveau_anglais",
+      "question": "Quel est votre niveau d'anglais ?",
+      "resume": "Anglais courant.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "Courant, niveau C1"
+    },
+    {
+      "question_id": "perso_1",
+      "question": "Pouvez-vous détailler la taille et la composition des équipes que vous avez encadrées ?",
+      "resume": "Encadre 14 personnes, sans encadrement intermédiaire.",
+      "adequation": "partielle",
+      "vigilance": "Taille d'équipe inférieure à celle attendue.",
+      "citation": "je n'ai pas encore géré de responsables d'équipe"
+    },
+    {
+      "question_id": "perso_2",
+      "question": "Quelle expérience avez-vous de la culture sécurité sur un site ?",
+      "resume": "Pratique de sécurité de base, sans CACES.",
+      "adequation": "partielle",
+      "vigilance": null,
+      "citation": "je n'ai pas de CACES"
+    }
+  ],
+  "recommandation": {
+    "valeur": "approfondir",
+    "argumentaire": "Bonne maîtrise du WMS, mais un management limité à 14 personnes : à approfondir en entretien sur sa capacité à diriger un site plus grand.",
+    "references": [
+      {
+        "type": "point_fort",
+        "index": 0
+      },
+      {
+        "type": "analyse_reponse",
+        "index": 6
+      },
+      {
+        "type": "competence_manquante",
+        "index": 0
+      }
+    ]
+  },
+  "limites": [
+    "Expérience de management inférieure au seuil demandé par l'offre."
+  ]
+}

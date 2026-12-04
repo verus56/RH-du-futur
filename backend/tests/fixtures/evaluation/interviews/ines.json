@@ -1,0 +1,89 @@
+{
+  "langue": "fr",
+  "questions_perso": [
+    "Avez-vous déjà utilisé un système de gestion d'entrepôt (WMS) ?",
+    "Qu'est-ce qui vous motive dans cette reconversion vers la logistique ?"
+  ],
+  "echanges": [
+    {
+      "question_id": "disponibilite",
+      "question": "Quand seriez-vous disponible pour prendre ce poste ?",
+      "reponse": "Je peux commencer dans un mois.",
+      "analyse": {
+        "valeur_texte": "un mois",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "mobilite",
+      "question": "Êtes-vous mobile géographiquement ?",
+      "reponse": "Non, je préfère rester autour de Grenoble.",
+      "analyse": {
+        "valeur_texte": "région de Grenoble",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "pretentions_salariales",
+      "question": "Quelles sont vos prétentions salariales ?",
+      "reponse": "Autour de 32 000 euros bruts annuels.",
+      "analyse": {
+        "valeur_texte": "32 000 EUR brut annuel",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "permis_conduire",
+      "question": "Avez-vous le permis de conduire ?",
+      "reponse": "Oui, j'ai le permis de conduire.",
+      "analyse": {
+        "valeur_texte": null,
+        "valeur_booleen": true,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "horaires_decales",
+      "question": "Êtes-vous disponible pour travailler en horaires décalés ?",
+      "reponse": "Oui, en grande surface j'ai l'habitude des horaires variables.",
+      "analyse": {
+        "valeur_texte": null,
+        "valeur_booleen": true,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "niveau_anglais",
+      "question": "Quel est votre niveau d'anglais ?",
+      "reponse": "Scolaire, je dirais A2.",
+      "analyse": {
+        "valeur_texte": "A2",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "perso_1",
+      "question": "Avez-vous déjà utilisé un système de gestion d'entrepôt (WMS) ?",
+      "reponse": "Non, je n'ai utilisé que le logiciel de commande de mon enseigne, jamais un WMS.",
+      "analyse": {
+        "valeur_texte": "aucun WMS",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "perso_2",
+      "question": "Qu'est-ce qui vous motive dans cette reconversion vers la logistique ?",
+      "reponse": "J'aime l'organisation des flux et la gestion des stocks, et je veux évoluer vers un poste de responsable.",
+      "analyse": {
+        "valeur_texte": "goût pour l'organisation des flux",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    }
+  ]
+}

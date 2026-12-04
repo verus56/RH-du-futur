@@ -1,0 +1,40 @@
+{
+  "evaluations": [
+    {
+      "code": "wms",
+      "statut": "non_rempli",
+      "citation": "Outils : logiciel de caisse et de commande de l'enseigne, Excel",
+      "explication": "Les outils cités sont un logiciel de caisse/commande et Excel, aucun WMS."
+    },
+    {
+      "code": "francais",
+      "statut": "rempli",
+      "citation": "BTS Management des unités commerciales",
+      "explication": "Exigence 4.10 : CV rédigé en français, parcours en France, aucun niveau déclaré ; diplôme français et CV rédigé en français."
+    },
+    {
+      "code": "anglais",
+      "statut": "non_rempli",
+      "citation": "anglais scolaire",
+      "explication": "Anglais de niveau scolaire uniquement."
+    },
+    {
+      "code": "formation",
+      "statut": "non_rempli",
+      "citation": "BTS Management des unités commerciales",
+      "explication": "BTS (Bac+2) en management commercial, pas de formation logistique Bac+3."
+    },
+    {
+      "code": "disponibilite",
+      "statut": "inconnu",
+      "citation": null,
+      "explication": "Aucune information sur la disponibilité dans le CV."
+    },
+    {
+      "code": "securite",
+      "statut": "inconnu",
+      "citation": null,
+      "explication": "Aucune information sur la sécurité ou le CACES dans le CV."
+    }
+  ]
+}

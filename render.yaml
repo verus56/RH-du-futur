@@ -1,0 +1,35 @@
+# Blueprint Render : backend FastAPI (image Docker avec ffmpeg).
+# Le frontend est déployé séparément sur Vercel (voir frontend/vercel.json).
+# Un disque persistant exige un plan payant (starter ou supérieur).
+services:
+  - type: web
+    name: rh-du-futur-backend
+    runtime: docker
+    plan: starter
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    healthCheckPath: /api/health
+    # Render injecte PORT ; le Dockerfile l'utilise (${PORT:-8000}).
+    disk:
+      name: sqlite-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      # Secret : à saisir dans le dashboard Render, jamais dans le dépôt.
+      - key: MISTRAL_API_KEY
+        sync: false
+      - key: MISTRAL_LLM_MODEL
+        value: mistral-small-latest
+      - key: MISTRAL_EVAL_MODEL
+        value: mistral-large-latest
+      - key: MISTRAL_STT_MODEL
+        value: voxtral-mini-transcribe-3-0
+      - key: MISTRAL_TTS_MODEL
+        value: voxtral-mini-tts-3-0
+      # Base SQLite sur le disque persistant monté sur /data.
+      - key: DATABASE_URL
+        value: sqlite:////data/app.db
+      # Origines exactes (sans « / » final), séparées par des virgules :
+      # renseigner le domaine Vercel du frontend dans le dashboard Render.
+      - key: CORS_ORIGINS
+        sync: false

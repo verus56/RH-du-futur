@@ -1,0 +1,115 @@
+{
+  "score_global": 72,
+  "niveau_confiance": "moyen",
+  "points_forts": [
+    {
+      "texte": "A dirigé un grand centre de distribution avec 70 personnes.",
+      "source": "cv",
+      "citation": "Managed a 50,000 m² ambient and chilled DC serving 140 stores, team of 70 including 6 shift leaders"
+    },
+    {
+      "texte": "Key user SAP EWM ayant conduit une migration.",
+      "source": "cv",
+      "citation": "SAP EWM key user, led the migration from SAP WM in 2019"
+    },
+    {
+      "texte": "Décrit la conduite concrète de la migration SAP EWM.",
+      "source": "entretien",
+      "citation": "planning the cut-over over a weekend and training the shift leaders beforehand"
+    }
+  ],
+  "competences_manquantes": [
+    {
+      "critere_id": "3a99ad15-a97d-5b83-9b60-be76e1067a8c",
+      "critere_libelle": "Français courant",
+      "explication": "Niveau de français B1 déclaré, inférieur au « français courant » exigé : à vérifier en entretien."
+    }
+  ],
+  "analyse_reponses": [
+    {
+      "question_id": "disponibilite",
+      "question": "When would you be available to start?",
+      "resume": "Disponible immédiatement.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "I am available immediately"
+    },
+    {
+      "question_id": "mobilite",
+      "question": "Are you geographically mobile?",
+      "resume": "Prête à s'installer ailleurs en France.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "I am happy to relocate within France"
+    },
+    {
+      "question_id": "pretentions_salariales",
+      "question": "What are your salary expectations?",
+      "resume": "Environ 55 k€ bruts annuels.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "Around 55,000 euros gross per year"
+    },
+    {
+      "question_id": "permis_conduire",
+      "question": "Do you hold a driving licence?",
+      "resume": "Titulaire du permis de conduire.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "I hold a driving licence"
+    },
+    {
+      "question_id": "horaires_decales",
+      "question": "Are you available to work shifted hours?",
+      "resume": "Habituée à gérer des équipes en horaires décalés.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "I managed shifts for years"
+    },
+    {
+      "question_id": "niveau_anglais",
+      "question": "What is your level of English?",
+      "resume": "Anglais courant.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "Fluent, C1"
+    },
+    {
+      "question_id": "perso_1",
+      "question": "Can you describe your day-to-day French working ability?",
+      "resume": "Comprend l'essentiel mais se déclare moins sûre à l'écrit.",
+      "adequation": "partielle",
+      "vigilance": "Niveau de français à vérifier (B1 déclaré) pour un poste exigeant le français courant.",
+      "citation": "I can handle routine conversations"
+    },
+    {
+      "question_id": "perso_2",
+      "question": "How did you lead the SAP EWM migration?",
+      "resume": "Conduite structurée de la migration SAP.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "training the shift leaders beforehand"
+    }
+  ],
+  "recommandation": {
+    "valeur": "approfondir",
+    "argumentaire": "Expérience de direction de site et de SAP EWM très solide ; le niveau de français déclaré (B1) est le point de vigilance à vérifier en entretien.",
+    "references": [
+      {
+        "type": "point_fort",
+        "index": 0
+      },
+      {
+        "type": "analyse_reponse",
+        "index": 6
+      },
+      {
+        "type": "competence_manquante",
+        "index": 0
+      }
+    ]
+  },
+  "limites": [
+    "Le niveau de français repose sur une déclaration et un échange court."
+  ]
+}

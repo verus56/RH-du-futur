@@ -1,0 +1,41 @@
+{
+  "experiences": [
+    {
+      "poste": "Chef d'équipe expédition",
+      "duree_mois": 72,
+      "taille_equipe": 15,
+      "est_encadrement_hierarchique": true,
+      "citation": "Encadrement de 15 agents de quai en équipes de nuit"
+    },
+    {
+      "poste": "Agent de quai",
+      "duree_mois": 24,
+      "taille_equipe": null,
+      "est_encadrement_hierarchique": false,
+      "citation": "Chargement, déchargement, contrôle des colis"
+    }
+  ],
+  "outils": [
+    {
+      "valeur": "WMS interne (fonctions de base)",
+      "citation": "Utilisation du WMS interne de l'entreprise (fonctions de base)"
+    }
+  ],
+  "langues": [
+    {
+      "valeur": "Anglais scolaire",
+      "citation": "anglais scolaire"
+    }
+  ],
+  "certifications": [
+    {
+      "valeur": "CACES R489 catégorie 1",
+      "citation": "CACES R489 catégorie 1"
+    }
+  ],
+  "formation": {
+    "valeur": "Bac professionnel Logistique",
+    "citation": "Bac professionnel Logistique"
+  },
+  "interruption_carriere": null
+}

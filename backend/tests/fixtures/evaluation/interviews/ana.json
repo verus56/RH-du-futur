@@ -1,0 +1,89 @@
+{
+  "langue": "en",
+  "questions_perso": [
+    "Can you describe your day-to-day French working ability?",
+    "How did you lead the SAP EWM migration?"
+  ],
+  "echanges": [
+    {
+      "question_id": "disponibilite",
+      "question": "When would you be available to start?",
+      "reponse": "I am available immediately.",
+      "analyse": {
+        "valeur_texte": "immediately",
+        "valeur_booleen": null,
+        "langue_detectee": "en"
+      }
+    },
+    {
+      "question_id": "mobilite",
+      "question": "Are you geographically mobile?",
+      "reponse": "Yes, I am happy to relocate within France.",
+      "analyse": {
+        "valeur_texte": "mobile in France",
+        "valeur_booleen": null,
+        "langue_detectee": "en"
+      }
+    },
+    {
+      "question_id": "pretentions_salariales",
+      "question": "What are your salary expectations?",
+      "reponse": "Around 55,000 euros gross per year.",
+      "analyse": {
+        "valeur_texte": "55,000 EUR gross annual",
+        "valeur_booleen": null,
+        "langue_detectee": "en"
+      }
+    },
+    {
+      "question_id": "permis_conduire",
+      "question": "Do you hold a driving licence?",
+      "reponse": "Yes, I hold a driving licence.",
+      "analyse": {
+        "valeur_texte": null,
+        "valeur_booleen": true,
+        "langue_detectee": "en"
+      }
+    },
+    {
+      "question_id": "horaires_decales",
+      "question": "Are you available to work shifted hours?",
+      "reponse": "Yes, I managed shifts for years, so shifted hours are fine.",
+      "analyse": {
+        "valeur_texte": null,
+        "valeur_booleen": true,
+        "langue_detectee": "en"
+      }
+    },
+    {
+      "question_id": "niveau_anglais",
+      "question": "What is your level of English?",
+      "reponse": "Fluent, C1.",
+      "analyse": {
+        "valeur_texte": "C1",
+        "valeur_booleen": null,
+        "langue_detectee": "en"
+      }
+    },
+    {
+      "question_id": "perso_1",
+      "question": "Can you describe your day-to-day French working ability?",
+      "reponse": "I understand most of what is said at work and I can handle routine conversations, but I still make mistakes in writing.",
+      "analyse": {
+        "valeur_texte": "intermediate French",
+        "valeur_booleen": null,
+        "langue_detectee": "en"
+      }
+    },
+    {
+      "question_id": "perso_2",
+      "question": "How did you lead the SAP EWM migration?",
+      "reponse": "I led the migration from SAP WM to SAP EWM, planning the cut-over over a weekend and training the shift leaders beforehand.",
+      "analyse": {
+        "valeur_texte": "SAP EWM migration",
+        "valeur_booleen": null,
+        "langue_detectee": "en"
+      }
+    }
+  ]
+}

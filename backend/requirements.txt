@@ -1,0 +1,8 @@
+fastapi==0.165.0
+uvicorn==0.55.0
+pydantic==2.14.4
+sqlmodel==0.0.50
+mistralai==3.10.0
+pymupdf==2.2
+python-docx==1.2.0
+python-multipart==0.0.34

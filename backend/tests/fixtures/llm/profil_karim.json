@@ -1,0 +1,60 @@
+{
+  "experiences": [
+    {
+      "poste": "Responsable d'entrepôt",
+      "duree_mois": 84,
+      "taille_equipe": 45,
+      "est_encadrement_hierarchique": true,
+      "citation": "45 collaborateurs dont 4 chefs d'équipe"
+    },
+    {
+      "poste": "Chef d'équipe préparation",
+      "duree_mois": 42,
+      "taille_equipe": 18,
+      "est_encadrement_hierarchique": true,
+      "citation": "Encadrement de 18 préparateurs en 2x8"
+    },
+    {
+      "poste": "Agent de maîtrise réception",
+      "duree_mois": 24,
+      "taille_equipe": null,
+      "est_encadrement_hierarchique": false,
+      "citation": "Organisation des quais de réception, contrôle qualité fournisseurs"
+    }
+  ],
+  "outils": [
+    {
+      "valeur": "SAP EWM",
+      "citation": "SAP EWM (key user puis référent site)"
+    },
+    {
+      "valeur": "Excel avancé",
+      "citation": "Excel avancé"
+    },
+    {
+      "valeur": "Power BI",
+      "citation": "Power BI"
+    }
+  ],
+  "langues": [
+    {
+      "valeur": "Anglais courant (TOEIC 905)",
+      "citation": "anglais courant (TOEIC 905)"
+    }
+  ],
+  "certifications": [
+    {
+      "valeur": "CACES R489 catégories 1, 3 et 5",
+      "citation": "CACES R489 catégories 1, 3 et 5"
+    },
+    {
+      "valeur": "SST",
+      "citation": "SST"
+    }
+  ],
+  "formation": {
+    "valeur": "Licence professionnelle Logistique et pilotage des flux",
+    "citation": "Licence professionnelle Logistique et pilotage des flux, IUT Lyon 1"
+  },
+  "interruption_carriere": null
+}

@@ -1,0 +1,52 @@
+{
+  "experiences": [
+    {
+      "poste": "Consultant senior puis manager",
+      "duree_mois": 108,
+      "taille_equipe": null,
+      "est_encadrement_hierarchique": false,
+      "citation": "Encadrement fonctionnel d'équipes projet de 3 à 5 consultants (pas de management hiérarchique)"
+    },
+    {
+      "poste": "Analyste supply chain",
+      "duree_mois": 24,
+      "taille_equipe": null,
+      "est_encadrement_hierarchique": false,
+      "citation": "Modélisation des coûts de distribution, appels d'offres transport"
+    }
+  ],
+  "outils": [
+    {
+      "valeur": "SAP EWM",
+      "citation": "SAP EWM et Reflex (côté fonctionnel)"
+    },
+    {
+      "valeur": "Reflex",
+      "citation": "Reflex"
+    },
+    {
+      "valeur": "Python",
+      "citation": "Python"
+    },
+    {
+      "valeur": "Power BI",
+      "citation": "Power BI"
+    }
+  ],
+  "langues": [
+    {
+      "valeur": "Anglais bilingue",
+      "citation": "anglais bilingue"
+    },
+    {
+      "valeur": "Allemand professionnel",
+      "citation": "allemand professionnel"
+    }
+  ],
+  "certifications": [],
+  "formation": {
+    "valeur": "Diplôme d'ingénieur, option génie industriel",
+    "citation": "Diplôme d'ingénieur, École Centrale de Nantes, option génie industriel"
+  },
+  "interruption_carriere": null
+}

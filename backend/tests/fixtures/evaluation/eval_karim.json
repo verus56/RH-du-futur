@@ -1,0 +1,115 @@
+{
+  "score_global": 88,
+  "niveau_confiance": "eleve",
+  "points_forts": [
+    {
+      "texte": "Dirige un grand site logistique avec 45 collaborateurs.",
+      "source": "cv",
+      "citation": "Direction d'un site de 35 000 m² approvisionnant 85 magasins, 45 collaborateurs dont 4 chefs d'équipe"
+    },
+    {
+      "texte": "A piloté le déploiement de SAP EWM sans rupture de service.",
+      "source": "cv",
+      "citation": "Pilotage du déploiement de SAP EWM en 2021 (go-live sans rupture de service)"
+    },
+    {
+      "texte": "Décrit concrètement la conduite d'un projet WMS en entretien.",
+      "source": "entretien",
+      "citation": "j'ai coordonné les tests, la formation de 45 personnes et le basculement de nuit, sans rupture de service"
+    }
+  ],
+  "competences_manquantes": [
+    {
+      "critere_id": "5c0d3ce1-dd30-5d1f-8ceb-5b336121ab60",
+      "critere_libelle": "Disponibilité horaires décalés",
+      "explication": "Préavis de huit semaines : la prise de poste ne sera pas immédiate."
+    }
+  ],
+  "analyse_reponses": [
+    {
+      "question_id": "disponibilite",
+      "question": "Quand seriez-vous disponible pour prendre ce poste ?",
+      "resume": "Disponible après un préavis de huit semaines.",
+      "adequation": "partielle",
+      "vigilance": "Délai à confronter au besoin de prise de poste rapide.",
+      "citation": "après mon préavis de huit semaines"
+    },
+    {
+      "question_id": "mobilite",
+      "question": "Êtes-vous mobile géographiquement ?",
+      "resume": "Mobile sur la région et ouvert à un changement de ville.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "mobile sur la région Auvergne-Rhône-Alpes"
+    },
+    {
+      "question_id": "pretentions_salariales",
+      "question": "Quelles sont vos prétentions salariales ?",
+      "resume": "Fourchette de 55 à 60 k€ bruts annuels.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "entre 55 000 et 60 000 euros bruts par an"
+    },
+    {
+      "question_id": "permis_conduire",
+      "question": "Avez-vous le permis de conduire ?",
+      "resume": "Titulaire du permis B.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "Oui, j'ai le permis B"
+    },
+    {
+      "question_id": "horaires_decales",
+      "question": "Êtes-vous disponible pour travailler en horaires décalés ?",
+      "resume": "Pratique déjà les horaires décalés lors des pics.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "je les pratique déjà lors des pics"
+    },
+    {
+      "question_id": "niveau_anglais",
+      "question": "Quel est votre niveau d'anglais ?",
+      "resume": "Anglais courant, cohérent avec le TOEIC du CV.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "Courant, C1"
+    },
+    {
+      "question_id": "perso_1",
+      "question": "Pouvez-vous décrire un déploiement WMS que vous avez piloté et ses résultats ?",
+      "resume": "Retour d'expérience précis sur le déploiement de SAP EWM.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "sans rupture de service"
+    },
+    {
+      "question_id": "perso_2",
+      "question": "Comment gérez-vous un pic d'activité avec une équipe réduite ?",
+      "resume": "Méthode structurée de gestion des pics d'activité.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "j'organise des briefings quotidiens"
+    }
+  ],
+  "recommandation": {
+    "valeur": "accepter",
+    "argumentaire": "Expérience de direction de site, maîtrise de SAP EWM et culture sécurité démontrées au CV et confirmées en entretien ; seul le délai de préavis est à anticiper.",
+    "references": [
+      {
+        "type": "point_fort",
+        "index": 0
+      },
+      {
+        "type": "point_fort",
+        "index": 1
+      },
+      {
+        "type": "analyse_reponse",
+        "index": 6
+      }
+    ]
+  },
+  "limites": [
+    "La disponibilité exacte reste à confirmer lors de la rencontre."
+  ]
+}

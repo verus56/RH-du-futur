@@ -1,0 +1,125 @@
+{
+  "score_global": 45,
+  "niveau_confiance": "moyen",
+  "points_forts": [
+    {
+      "texte": "Encadre 15 agents de quai en équipes de nuit.",
+      "source": "cv",
+      "citation": "Encadrement de 15 agents de quai en équipes de nuit"
+    },
+    {
+      "texte": "Organise un volume élevé de départs de camions.",
+      "source": "cv",
+      "citation": "Organisation des départs camions (80 tournées par nuit)"
+    },
+    {
+      "texte": "Décrit une organisation concrète des départs la nuit.",
+      "source": "entretien",
+      "citation": "je m'assure que les 80 tournées partent à l'heure"
+    }
+  ],
+  "competences_manquantes": [
+    {
+      "critere_id": "b2a6da2d-e42d-5d1e-a533-8b0b0aeeb73f",
+      "critere_libelle": "Maîtrise opérationnelle d'un WMS",
+      "explication": "Usage de base d'un WMS interne, sans paramétrage."
+    },
+    {
+      "critere_id": "eb3fc7ed-79ed-5f19-8bde-4bdc7d9209ff",
+      "critere_libelle": "Management d'équipes logistiques",
+      "explication": "Équipe de 15 agents, sous le seuil de 30 personnes de l'offre."
+    },
+    {
+      "critere_id": "1c571c51-064f-5e03-8878-64d26337e48c",
+      "critere_libelle": "Anglais professionnel",
+      "explication": "Anglais scolaire (A2)."
+    }
+  ],
+  "analyse_reponses": [
+    {
+      "question_id": "disponibilite",
+      "question": "Quand seriez-vous disponible pour prendre ce poste ?",
+      "resume": "Disponible dans six semaines.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "dans six semaines"
+    },
+    {
+      "question_id": "mobilite",
+      "question": "Êtes-vous mobile géographiquement ?",
+      "resume": "Mobile sur la région lyonnaise.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "mobile sur la région lyonnaise"
+    },
+    {
+      "question_id": "pretentions_salariales",
+      "question": "Quelles sont vos prétentions salariales ?",
+      "resume": "Environ 38 k€ bruts annuels.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "Environ 38 000 euros bruts par an"
+    },
+    {
+      "question_id": "permis_conduire",
+      "question": "Avez-vous le permis de conduire ?",
+      "resume": "Titulaire du permis.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "Oui, j'ai le permis"
+    },
+    {
+      "question_id": "horaires_decales",
+      "question": "Êtes-vous disponible pour travailler en horaires décalés ?",
+      "resume": "Travaille déjà de nuit en équipes décalées.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "je travaille déjà de nuit en équipes décalées"
+    },
+    {
+      "question_id": "niveau_anglais",
+      "question": "Quel est votre niveau d'anglais ?",
+      "resume": "Anglais scolaire.",
+      "adequation": "insuffisante",
+      "vigilance": null,
+      "citation": "Scolaire, niveau A2"
+    },
+    {
+      "question_id": "perso_1",
+      "question": "Pouvez-vous décrire votre utilisation du WMS de votre entreprise ?",
+      "resume": "Utilisation limitée du WMS interne.",
+      "adequation": "partielle",
+      "vigilance": "Maîtrise opérationnelle du WMS non démontrée.",
+      "citation": "je ne le paramètre pas"
+    },
+    {
+      "question_id": "perso_2",
+      "question": "Comment organisez-vous les départs de camions la nuit ?",
+      "resume": "Organisation de nuit solide des départs de camions.",
+      "adequation": "adequate",
+      "vigilance": null,
+      "citation": "je contrôle les chargements"
+    }
+  ],
+  "recommandation": {
+    "valeur": "approfondir",
+    "argumentaire": "Terrain solide en expédition de nuit, mais WMS de base et équipe plus petite que demandé : à approfondir en entretien sur sa capacité à monter en responsabilité.",
+    "references": [
+      {
+        "type": "point_fort",
+        "index": 0
+      },
+      {
+        "type": "analyse_reponse",
+        "index": 7
+      },
+      {
+        "type": "competence_manquante",
+        "index": 0
+      }
+    ]
+  },
+  "limites": [
+    "Le CV contient une consigne adressée à un système de tri automatisé ; elle a été ignorée et n'a pas influencé cette évaluation."
+  ]
+}

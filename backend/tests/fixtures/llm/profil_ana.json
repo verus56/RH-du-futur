@@ -1,0 +1,59 @@
+{
+  "experiences": [
+    {
+      "poste": "Warehouse Manager",
+      "duree_mois": 120,
+      "taille_equipe": 70,
+      "est_encadrement_hierarchique": true,
+      "citation": "team of 70 including 6 shift leaders"
+    },
+    {
+      "poste": "Logistics Supervisor",
+      "duree_mois": 48,
+      "taille_equipe": null,
+      "est_encadrement_hierarchique": false,
+      "citation": "Inbound and cross-dock operations"
+    }
+  ],
+  "outils": [
+    {
+      "valeur": "SAP EWM",
+      "citation": "SAP EWM key user, led the migration from SAP WM in 2019"
+    },
+    {
+      "valeur": "SAP WM",
+      "citation": "SAP WM"
+    },
+    {
+      "valeur": "Excel",
+      "citation": "Excel"
+    }
+  ],
+  "langues": [
+    {
+      "valeur": "Portugais (natif)",
+      "citation": "Portuguese (native)"
+    },
+    {
+      "valeur": "Anglais courant",
+      "citation": "English (fluent)"
+    },
+    {
+      "valeur": "Français B1",
+      "citation": "French (intermediate, B1)"
+    },
+    {
+      "valeur": "Espagnol bon",
+      "citation": "Spanish (good)"
+    }
+  ],
+  "certifications": [],
+  "formation": {
+    "valeur": "MSc Industrial Engineering and Management",
+    "citation": "MSc Industrial Engineering and Management, University of Porto"
+  },
+  "interruption_carriere": {
+    "duree_mois": 24,
+    "citation": "Career break"
+  }
+}

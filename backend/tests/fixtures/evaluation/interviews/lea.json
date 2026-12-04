@@ -1,0 +1,89 @@
+{
+  "langue": "fr",
+  "questions_perso": [
+    "Pouvez-vous détailler la taille et la composition des équipes que vous avez encadrées ?",
+    "Quelle expérience avez-vous de la culture sécurité sur un site ?"
+  ],
+  "echanges": [
+    {
+      "question_id": "disponibilite",
+      "question": "Quand seriez-vous disponible pour prendre ce poste ?",
+      "reponse": "Je suis disponible dans trois mois, mon préavis est de trois mois.",
+      "analyse": {
+        "valeur_texte": "trois mois",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "mobilite",
+      "question": "Êtes-vous mobile géographiquement ?",
+      "reponse": "Oui, j'ai une mobilité nationale, je souhaite rester dans le Nord ou rejoindre la région parisienne.",
+      "analyse": {
+        "valeur_texte": "mobilité nationale",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "pretentions_salariales",
+      "question": "Quelles sont vos prétentions salariales ?",
+      "reponse": "Autour de 45 000 euros bruts annuels.",
+      "analyse": {
+        "valeur_texte": "45 000 EUR brut annuel",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "permis_conduire",
+      "question": "Avez-vous le permis de conduire ?",
+      "reponse": "Oui, j'ai le permis de conduire.",
+      "analyse": {
+        "valeur_texte": null,
+        "valeur_booleen": true,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "horaires_decales",
+      "question": "Êtes-vous disponible pour travailler en horaires décalés ?",
+      "reponse": "Oui, je suis habituée aux horaires décalés pendant le Black Friday.",
+      "analyse": {
+        "valeur_texte": null,
+        "valeur_booleen": true,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "niveau_anglais",
+      "question": "Quel est votre niveau d'anglais ?",
+      "reponse": "Courant, niveau C1.",
+      "analyse": {
+        "valeur_texte": "C1",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "perso_1",
+      "question": "Pouvez-vous détailler la taille et la composition des équipes que vous avez encadrées ?",
+      "reponse": "J'encadre douze préparateurs et deux caristes, je suis leur référente au quotidien mais je n'ai pas encore géré de responsables d'équipe.",
+      "analyse": {
+        "valeur_texte": "14 personnes, sans responsables d'équipe",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    },
+    {
+      "question_id": "perso_2",
+      "question": "Quelle expérience avez-vous de la culture sécurité sur un site ?",
+      "reponse": "J'anime des quarts d'heure sécurité hebdomadaires, mais je n'ai pas de CACES.",
+      "analyse": {
+        "valeur_texte": "quarts d'heure sécurité, pas de CACES",
+        "valeur_booleen": null,
+        "langue_detectee": "fr"
+      }
+    }
+  ]
+}

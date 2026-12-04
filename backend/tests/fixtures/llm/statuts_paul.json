@@ -1,0 +1,40 @@
+{
+  "evaluations": [
+    {
+      "code": "wms",
+      "statut": "partiel",
+      "citation": "Utilisation du WMS interne de l'entreprise (fonctions de base)",
+      "explication": "Utilisation d'un WMS interne limitée aux fonctions de base."
+    },
+    {
+      "code": "francais",
+      "statut": "rempli",
+      "citation": "Bac professionnel Logistique",
+      "explication": "Exigence 4.10 : CV rédigé en français, parcours en France, aucun niveau déclaré ; diplôme français et CV rédigé en français."
+    },
+    {
+      "code": "anglais",
+      "statut": "non_rempli",
+      "citation": "anglais scolaire",
+      "explication": "Anglais de niveau scolaire uniquement."
+    },
+    {
+      "code": "formation",
+      "statut": "non_rempli",
+      "citation": "Bac professionnel Logistique",
+      "explication": "Bac professionnel (Bac+0), inférieur au Bac+3 demandé."
+    },
+    {
+      "code": "disponibilite",
+      "statut": "inconnu",
+      "citation": null,
+      "explication": "Équipes de nuit mentionnées mais aucune information sur la disponibilité."
+    },
+    {
+      "code": "securite",
+      "statut": "rempli",
+      "citation": "CACES R489 catégorie 1",
+      "explication": "CACES R489 catégorie 1."
+    }
+  ]
+}
