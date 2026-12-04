@@ -3,9 +3,15 @@
 Application de tri de candidatures pour un recruteur. Elle lit une annonce, en extrait des critères, analyse des CV, classe chaque candidat (**A rencontrer**, **A examiner**, **Non retenu**) avec des citations vérifiables, puis, pour les candidats que le recruteur sélectionne, propose un pré-entretien **vocal tour par tour** (mode texte toujours disponible). Une fois l'entretien clos, une **évaluation finale par LLM** (aide à la décision) est générée automatiquement ; le recruteur accepte ou refuse, et le message au candidat n'est envoyé (simulé) qu'après sa confirmation explicite. Le tout se pilote dans un **tableau Kanban à trois colonnes**.
 
 
+## Accès en ligne
+
+- **Frontend (recruteur et candidat)** : https://frontend-three-alpha-92.vercel.app/
+- **Backend (documentation de l'API)** : https://sylvie-f62z.onrender.com/docs#/
+
 ## Table des matières
 
 - [RH du futur : pré-qualification de candidatures](#rh-du-futur--pré-qualification-de-candidatures)
+  - [Accès en ligne](#accès-en-ligne)
   - [Table des matières](#table-des-matières)
   - [Prérequis](#prérequis)
   - [Installation et démarrage](#installation-et-démarrage)
@@ -61,7 +67,6 @@ Application de tri de candidatures pour un recruteur. Elle lit une annonce, en e
 ## Prérequis
 
 - Docker et Docker Compose (voie recommandée), ou en local sans Docker : Python 3.11, Node.js, `ffmpeg` (normalisation audio).
-(#ce-qui-fonctionne-sans-clé-api-et-ce-qui-en-demande-une)).
 
 ## Installation et démarrage
 
@@ -378,7 +383,7 @@ sequenceDiagram
     B-->>F: La carte rejoint Acceptés ou Refusés
 ```
 
-Sans clé API, les appels vers Mistral échouent proprement (voir [mode dégradé](#ce-qui-fonctionne-sans-clé-api-et-ce-qui-en-demande-une)).
+Sans clé API, les appels vers Mistral échouent proprement.
 
 ### Modèle de données
 
