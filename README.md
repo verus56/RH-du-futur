@@ -118,7 +118,7 @@ Toutes sont décrites dans [`.env.example`](.env.example). Les mêmes noms serve
 |---|---|---|
 | `MISTRAL_API_KEY` | Clé API Mistral (secret, côté backend uniquement). Vide : mode dégradé. | vide à renseigner |
 | `MISTRAL_LLM_MODEL` | Modèle texte (extraction, évaluation, pré-entretien, messages) | `mistral-small-latest` |
-| `MISTRAL_EVAL_MODEL` | Modèle de l'Évaluation_Finale (aide à la décision). Vide : repli sur `MISTRAL_LLM_MODEL` | `mistral-large-latest` |
+| `MISTRAL_EVAL_MODEL` | Modèle de l'Évaluation_Finale (aide à la décision). Vide : repli sur `MISTRAL_LLM_MODEL` | `mistral-small-latest` |
 | `MISTRAL_STT_MODEL` | Modèle de transcription (voix vers texte) | `voxtral-mini-transcribe-3-0` |
 | `MISTRAL_TTS_MODEL` | Modèle de synthèse vocale (texte vers voix) | `voxtral-mini-tts-3-0` |
 | `DATABASE_URL` | Base SQLite | `sqlite:////data/app.db` |
@@ -127,7 +127,7 @@ Toutes sont décrites dans [`.env.example`](.env.example). Les mêmes noms serve
 
 Les noms de modèles audio évoluent : ils ne sont modifiés que dans `.env`. Documentation : [API Mistral](https://docs.mistral.ai/api) et [Audio Mistral](https://docs.mistral.ai/studio/audio).
 
-`MISTRAL_EVAL_MODEL` ne sert qu'à l'évaluation finale (modèle plus capable, appelé une fois par candidat après la clôture de l'entretien). Aucun message n'est envoyé sans confirmation du recruteur.
+`MISTRAL_EVAL_MODEL` ne sert qu'à l'évaluation finale, appelée une fois par candidat après la clôture de l'entretien. `mistral-small-latest` est le réglage testé : `mistral-large-latest` dépasse le délai de 30 secondes et ne renvoie pas toujours une réponse valide. Aucun message n'est envoyé sans confirmation du recruteur.
 
 > Ne commitez jamais `.env`. Ne mettez aucune clé réelle dans `.env.example`.
 

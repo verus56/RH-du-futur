@@ -62,10 +62,11 @@ def test_route_audio_trop_long_422_mode_texte():
 
 # ----------------------------------------------------------------- ffmpeg réel, plusieurs formats
 @pytest.mark.skipif(shutil.which("ffmpeg") is None, reason="ffmpeg absent")
-@pytest.mark.parametrize("codec,fmt,ext", [
-    ("libopus", "webm", "webm"), ("aac", "mp4", "mp4"), ("libvorbis", "ogg", "ogg"),
+# Formats acceptés tels quels (FORMATS_DIRECTS : wav, mpeg, ogg) ; les autres sont convertis en WAV.
+@pytest.mark.parametrize("codec,fmt,ext,attendu", [
+    ("libopus", "webm", "webm", "wav"), ("aac", "mp4", "mp4", "wav"), ("libvorbis", "ogg", "ogg", "ogg"),
 ])
-def test_normalisation_ffmpeg_formats(tmp_path, codec, fmt, ext):
+def test_normalisation_ffmpeg_formats(tmp_path, codec, fmt, ext, attendu):
     out = tmp_path / f"a.{ext}"
     res = subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "sine=d=0.3", "-c:a", codec,
                           "-f", fmt, str(out)], capture_output=True)
@@ -74,8 +75,9 @@ def test_normalisation_ffmpeg_formats(tmp_path, codec, fmt, ext):
     blob = out.read_bytes()
     avant = tmp_entries()
     sortie = asyncio.run(AudioService(ReplayLLMClient()).normaliser(blob))
-    assert detecter_type(sortie) == "wav" and tmp_entries() == avant
-    assert duree_wav_secondes(sortie) is not None and duree_wav_secondes(sortie) < 5
+    assert detecter_type(sortie) == attendu and tmp_entries() == avant
+    if attendu == "wav":
+        assert duree_wav_secondes(sortie) is not None and duree_wav_secondes(sortie) < 5
 
 
 # ----------------------------------------------------------------- suppression de l'audio (route)

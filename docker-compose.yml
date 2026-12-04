@@ -10,7 +10,7 @@ services:
       # La clé est lue depuis .env ou l'environnement ; absente => mode dégradé.
       MISTRAL_API_KEY: ${MISTRAL_API_KEY:-}
       MISTRAL_LLM_MODEL: ${MISTRAL_LLM_MODEL:-mistral-small-latest}
-      MISTRAL_EVAL_MODEL: ${MISTRAL_EVAL_MODEL:-mistral-large-latest}
+      MISTRAL_EVAL_MODEL: ${MISTRAL_EVAL_MODEL:-mistral-small-latest}
       MISTRAL_STT_MODEL: ${MISTRAL_STT_MODEL:-voxtral-mini-transcribe-3-0}
       MISTRAL_TTS_MODEL: ${MISTRAL_TTS_MODEL:-voxtral-mini-tts-3-0}
       DATABASE_URL: ${DATABASE_URL:-sqlite:////data/app.db}
@@ -47,7 +47,7 @@ services:
     environment:
       MISTRAL_API_KEY: ${MISTRAL_API_KEY:-}
       MISTRAL_LLM_MODEL: ${MISTRAL_LLM_MODEL:-mistral-small-latest}
-      MISTRAL_EVAL_MODEL: ${MISTRAL_EVAL_MODEL:-mistral-large-latest}
+      MISTRAL_EVAL_MODEL: ${MISTRAL_EVAL_MODEL:-mistral-small-latest}
       MISTRAL_STT_MODEL: ${MISTRAL_STT_MODEL:-voxtral-mini-transcribe-3-0}
       MISTRAL_TTS_MODEL: ${MISTRAL_TTS_MODEL:-voxtral-mini-tts-3-0}
       DATABASE_URL: ${DATABASE_URL:-sqlite:////data/app.db}
@@ -65,7 +65,12 @@ services:
     environment:
       MISTRAL_API_KEY: ""
       DATABASE_URL: "sqlite://"
-    command: ["sh", "-c", "pip install --no-cache-dir -r requirements-dev.txt && pytest -q"]
+    # Le dépôt est monté en lecture seule : certains tests lisent frontend/, .env.example et .gitignore
+    # à la racine. Les tests tournent depuis backend/ pour que la racine du dépôt soit /repo.
+    working_dir: /repo/backend
+    volumes:
+      - ./:/repo:ro
+    command: ["sh", "-c", "pip install --no-cache-dir -q -r requirements-dev.txt && pytest -q -p no:cacheprovider"]
 
 # PERSISTANCE : la base vit dans le volume nommé sqlite_data (/data/app.db). 
 # ATTENTION : `docker compose down -v` (ou `docker volume rm`) SUPPRIME ce volume et toutes les données.
